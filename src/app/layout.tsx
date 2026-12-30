@@ -8,6 +8,7 @@ import '@/styles/pages.css';
 import '@/styles/demos.css';
 import '@/styles/visuals.css';
 import '@/styles/spatial.css';
+import '@/styles/editorial.css';
 import { site } from '@/data/site';
 import { defaultLocale } from '@/i18n/config';
 
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: '#060709', colorScheme: 'dark', width: 'device-width', initialScale: 1 };
+export const viewport: Viewport = { themeColor: '#101411', colorScheme: 'dark', width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
