@@ -250,3 +250,17 @@
 }
 @keyframes ed-wave{from{transform:scaleY(.55);opacity:.55}to{transform:scaleY(1.15);opacity:1}}
 @keyframes ed-image-in{from{opacity:.65;transform:scale(1.012)}to{opacity:1;transform:scale(1)}}
+
+
+/* About portrait: keep the real source photograph intact on every breakpoint. */
+.ed-about-grid{grid-template-columns:minmax(120px,.42fr) minmax(220px,.72fr) minmax(0,1.35fr);align-items:start}
+.ed-about-portrait{position:relative;width:min(100%,360px);aspect-ratio:1;overflow:hidden;background:#242a25;border:1px solid rgba(230,236,219,.16)}
+.ed-about-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.ed-about-portrait figcaption{position:absolute;inset:auto 14px 12px;color:#f0eee7;font:400 9px/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+@media(max-width:900px){
+  .ed-about-grid{grid-template-columns:1fr;gap:22px}
+  .ed-about-portrait{width:min(100%,340px);margin:0}
+}
+@media(max-width:560px){
+  .ed-about-portrait{width:min(100%,300px);margin-inline:auto}
+}
