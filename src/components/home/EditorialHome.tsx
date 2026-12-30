@@ -136,6 +136,17 @@ export function EditorialHome({ t, c, L }: Props) {
       <section id="about" className="ed-about" aria-labelledby="ed-about-title">
         <div className="ed-wrap ed-about-grid">
           <p className="ed-kicker">A LITTLE ABOUT ME <span>/ 06</span></p>
+          <figure className="ed-about-portrait">
+            <img
+              src="/img/portrait-bilal.webp"
+              alt="Bilal Bugti — portrait"
+              width={1024}
+              height={1024}
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>Bilal Bugti</figcaption>
+          </figure>
           <div className="ed-about-copy">
             <h2 id="ed-about-title">Curiosity first.<br /><em>Useful work always.</em></h2>
             <p>I’m Bilal — a self-directed builder interested in the point where technology meets everyday business. I learn by making, testing and improving, then bring that thinking to products and systems people can actually use.</p>
