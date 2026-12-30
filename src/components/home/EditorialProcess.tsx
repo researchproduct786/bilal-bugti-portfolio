@@ -22,7 +22,7 @@ export function EditorialProcess({ t }: { t: Dict }) {
     <section id="process" className="ed-process" aria-labelledby="ed-process-title">
       <div className="ed-wrap">
         <header className="ed-section-head">
-          <p className="ed-kicker">{p.kicker.toUpperCase()} <span>/ 05</span></p>
+          <p className="ed-kicker">{p.kicker.toUpperCase()} <span>/ 06</span></p>
           <div>
             <h2 id="ed-process-title">Clear steps.<br /><em>No black box.</em></h2>
             <p>Know what is happening, what comes next and what you receive at every stage.</p>

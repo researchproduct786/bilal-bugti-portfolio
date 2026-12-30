@@ -261,3 +261,8 @@ details.faq p { padding: 0 0 26px; color: var(--silver); max-width: 44em; }
 @media (max-width: 380px) {
   .btn { white-space: normal; padding-block: 12px; text-align: start; gap: 10px; min-height: 48px; }
 }
+
+.reveal{--reveal-x:0px;--reveal-y:22px;transform:translate3d(var(--reveal-x),var(--reveal-y),0);transition-timing-function:cubic-bezier(.22,1,.36,1)}
+.reveal[data-direction="left"]{--reveal-x:-48px;--reveal-y:0px}.reveal[data-direction="right"]{--reveal-x:48px;--reveal-y:0px}.reveal[data-direction="up"]{--reveal-x:0px;--reveal-y:30px}
+.reveal.is-in{--reveal-x:0px;--reveal-y:0px}
+@media(max-width:900px){.reveal[data-direction="left"],.reveal[data-direction="right"],.reveal[data-direction="up"]{--reveal-x:0px;--reveal-y:34px}}

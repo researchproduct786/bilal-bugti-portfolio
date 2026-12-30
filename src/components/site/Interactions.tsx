@@ -20,6 +20,18 @@ export function Interactions() {
     // spatial layout. They all resolve by adding `.is-in`.
     const SEL = '.reveal:not(.is-in), .reveal2:not(.is-in), .rise:not(.is-in), .slide-in:not(.is-in), .depth-in:not(.is-in), .focus-in:not(.is-in), .unmask:not(.is-in)';
     const els = Array.from(document.querySelectorAll<HTMLElement>(SEL));
+    // Related cards alternate from opposite sides on desktop; mobile CSS switches
+    // every directional reveal to a smooth bottom-up entrance.
+    const groups = new Map<HTMLElement, HTMLElement[]>();
+    for (const el of els) {
+      if (el.dataset.direction || !el.parentElement) continue;
+      const parent = el.parentElement;
+      const group = groups.get(parent) ?? Array.from(parent.children)
+        .filter((node): node is HTMLElement => node instanceof HTMLElement && node.matches(SEL));
+      groups.set(parent, group);
+      const index = group.indexOf(el);
+      el.dataset.direction = group.length > 1 ? (index % 2 === 0 ? 'left' : 'right') : 'up';
+    }
     if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('is-in')); return; }
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }

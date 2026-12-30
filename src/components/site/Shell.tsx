@@ -8,6 +8,7 @@ import { Footer } from './Footer';
 import { Interactions } from './Interactions';
 import { DepthMotion } from './DepthMotion';
 import { MobileBar } from './MobileBar';
+import { WhatsAppButton } from './WhatsAppButton';
 
 /**
  * The chrome every page shares. Locale-aware navigation labels are assembled on the server
@@ -39,23 +40,19 @@ export function Shell({
        bar carries the five sections; on the homepage each one jumps to its chapter. */
     primary: [
       { href: '/services', label: t.nav.services, chapter: 'services' },
+      { href: '/lab', label: 'AI Studio', chapter: 'agents' },
       { href: '/work', label: t.nav.work, chapter: 'work' },
       { href: '/process', label: t.nav.process, chapter: 'process' },
       { href: '/about', label: t.nav.about, chapter: 'about' },
       { href: '/contact', label: t.nav.contact },
     ],
     index: [
-      { href: '/', label: t.ui.home, note: c.projects.length ? `${c.projects.length} ${t.nav.work}` : '' },
-      { href: '/work', label: t.nav.work, note: t.work.title },
-      { href: '/services', label: t.nav.services, note: t.services.title },
-      { href: '/process', label: t.nav.process, note: t.process.kicker },
-      { href: '/industries', label: t.nav.industries, note: c.pages.industries.title },
-      { href: '/case-studies', label: t.nav.caseStudies, note: c.pages.caseStudies.title },
-      { href: '/about', label: t.nav.about, note: t.about.title },
-      { href: '/insights', label: t.nav.insights, note: t.insights.title },
-      { href: '/testimonials', label: t.nav.testimonials, note: t.home.testimonialTitle },
-      { href: '/lab', label: t.nav.lab, note: c.pages.lab.title },
-      { href: '/contact', label: t.nav.contact, note: t.contact.title },
+      { href: '/work', label: t.nav.work, note: 'Selected builds and interactive demos' },
+      { href: '/services', label: t.nav.services, note: 'Web, apps and connected systems' },
+      { href: '/lab', label: 'AI Studio', note: 'A coordinated team of specialist agents' },
+      { href: '/process', label: t.nav.process, note: 'Seven clear project steps' },
+      { href: '/about', label: t.nav.about, note: 'About Bilal' },
+      { href: '/contact', label: t.nav.contact, note: 'Start a conversation' },
     ],
   };
 
@@ -77,6 +74,7 @@ export function Shell({
       <main id="main" tabIndex={-1} style={{ outline: 'none' }}>{children}</main>
       <Footer b={b} name={site.name} minimal={minimalFooter} />
       <MobileBar label={t.contact.kicker} closeLabel={t.ui.close} />
+      <WhatsAppButton />
       <Interactions />
       <DepthMotion />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
