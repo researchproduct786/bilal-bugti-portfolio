@@ -223,7 +223,7 @@ export const contentFr: SiteContent = {
   ],
   story: [
     { n: '01', title: 'Curiosité', body: 'Tout a commencé par le désir de comprendre comment les choses marchent. Explorer la technologie, démonter des idées et chercher à rendre quelque chose un peu meilleur.' },
-    { n: '02', title: 'Apprentissage', body: 'Six à sept ans à explorer et apprendre seul le monde numérique — logiciel, commerce en ligne, design, marketing — avec la conviction que la technologie façonnera l’avenir.' },
+    { n: '02', title: 'Apprentissage', body: 'Trois ans d’expérience pratique dans les produits numériques, les systèmes d’entreprise et la technologie créative.' },
     { n: '03', title: 'Construction', body: 'L’apprentissage est devenu pratique : projets numériques, idées d’entreprise, logiciels, et aider d’autres personnes à comprendre et améliorer leur activité.' },
     { n: '04', title: 'Contraintes', body: 'Un ordinateur lent. Du matériel limité. Une connexion peu fiable. Ces limites ont enseigné la persévérance, la débrouillardise et l’art de tirer le maximum de l’existant.' },
     { n: '05', title: 'Ambition', body: 'L’ambition dépasse la réussite personnelle : bâtir un jour des entreprises et institutions qui créent opportunité, emploi, éducation et accès aux soins pour des communautés délaissées.' },

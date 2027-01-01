@@ -223,7 +223,7 @@ export const contentDe: SiteContent = {
   ],
   story: [
     { n: '01', title: 'Neugier', body: 'Es begann mit dem Wunsch zu verstehen, wie Dinge funktionieren. Technik erkunden, Ideen auseinandernehmen und Wege suchen, etwas ein wenig besser zu machen.' },
-    { n: '02', title: 'Lernen', body: 'Sechs bis sieben Jahre, in denen ich mir die digitale Welt selbst beigebracht habe — Software, Online-Geschäft, Design, Marketing — aus der Überzeugung, dass Technik die Zukunft prägt.' },
+    { n: '02', title: 'Lernen', body: 'Drei Jahre praktische Erfahrung mit digitalen Produkten, Geschäftssystemen und kreativer Technologie.' },
     { n: '03', title: 'Bauen', body: 'Lernen wurde Praxis: digitale Projekte, Geschäftsideen, Software und anderen helfen, ihr eigenes Geschäft zu verstehen und zu verbessern.' },
     { n: '04', title: 'Grenzen', body: 'Ein langsamer Laptop. Begrenzte Hardware. Unzuverlässiges Internet. Diese Grenzen lehrten Ausdauer, Findigkeit und das Beste aus dem zu machen, was da ist.' },
     { n: '05', title: 'Vision', body: 'Der Ehrgeiz reicht über persönlichen Erfolg hinaus: eines Tages Unternehmen und Institutionen zu bauen, die Chancen, Arbeit, Bildung und Gesundheitszugang für benachteiligte Gemeinschaften schaffen.' },

@@ -223,7 +223,7 @@ export const contentEs: SiteContent = {
   ],
   story: [
     { n: '01', title: 'Curiosidad', body: 'Empezó con querer saber cómo funcionan las cosas. Explorar tecnología, desmontar ideas y buscar cómo dejar algo un poco mejor de lo que estaba.' },
-    { n: '02', title: 'Aprendizaje', body: 'Seis o siete años explorando y aprendiendo por mi cuenta el mundo digital —software, negocio online, diseño, marketing— desde la convicción de que la tecnología dará forma al futuro.' },
+    { n: '02', title: 'Aprendizaje', body: 'Tres años de experiencia práctica creando productos digitales, sistemas empresariales y tecnología creativa.' },
     { n: '03', title: 'Construcción', body: 'El aprendizaje se volvió práctica: proyectos digitales, ideas de negocio, software y ayudar a otras personas a entender y mejorar sus empresas.' },
     { n: '04', title: 'Limitaciones', body: 'Un portátil lento. Hardware limitado. Internet poco fiable. Esos límites enseñaron persistencia, ingenio y cómo sacar lo máximo de lo que hay.' },
     { n: '05', title: 'Visión', body: 'La ambición va más allá del éxito personal: construir algún día empresas e instituciones que creen oportunidad, empleo, educación y acceso a la salud en comunidades desatendidas.' },
