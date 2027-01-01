@@ -284,7 +284,7 @@ export const contentEn: SiteContent = {
 
   story: [
     { n: '01', title: 'Curiosity', body: 'It began with wanting to know how things work. Exploring technology, taking ideas apart, and looking for ways to make something a little better than it was.' },
-    { n: '02', title: 'Learning', body: 'Six to seven years of exploring and teaching myself the digital world — software, online business, design, marketing — from the belief that technology will shape the future, and that it is better to prepare for it than fall behind.' },
+    { n: '02', title: 'Learning', body: 'Three years of hands-on experience building digital products, business systems and creative technology.' },
     { n: '03', title: 'Building', body: 'Learning turned into practice: digital projects, business ideas, software, and helping other people understand and improve their own businesses.' },
     { n: '04', title: 'Constraints', body: 'A slow laptop. Limited hardware. Internet that could not be relied on. Those limits taught persistence, resourcefulness and how to get the most out of what is available.' },
     { n: '05', title: 'Vision', body: 'The ambition reaches past personal success: to one day build businesses and institutions that create opportunity, employment, education and access to healthcare for underserved communities.' },

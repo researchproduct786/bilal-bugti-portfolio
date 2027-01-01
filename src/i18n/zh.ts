@@ -36,7 +36,7 @@ export const zh: Dict = {
     home: '首页',
     soundOn: '声音已开',
     soundOff: '声音已关',
-    footerNote: '六个项目均为自主创作的概念作品，品牌为虚构，数据为示例。未展示也未宣称任何客户项目。',
+    footerNote: '作品集中的六个项目均明确标注为概念演示。私人客户项目仅以匿名重制视觉方式展示。',
     rights: '版权所有。',
     breadcrumb: '面包屑导航',
     primaryNav: '主导航',
@@ -122,7 +122,7 @@ export const zh: Dict = {
     aboutKicker: '关于',
     aboutTitle: '先有好奇，其余随之而来。',
     aboutBody:
-      '六到七年的自主学习，涉及开发、设计、营销，以及线上企业究竟如何运转。没有虚构的头衔，也没有借来的客户故事。',
+      '三年的自主学习，涉及开发、设计、营销，以及线上企业究竟如何运转。没有虚构的头衔，也没有借来的客户故事。',
     testimonialKicker: '评价',
     testimonialTitle: '没有任何编造，所以这一部分坦承它是空的。',
     testimonialBody: '真实评价只在获得客户原话、许可与来源链接后才会发布。这里展示预留位置，而不是编一个出来。',
@@ -239,7 +239,7 @@ export const zh: Dict = {
   },
   about: {
     kicker: '关于',
-    title: '把六到七年的好奇心认真对待。',
+    title: '把三年的好奇心认真对待。',
     lede: '这不是职业履历，而是学习履历。以下是我实际做过的事，平实地写出来。',
     inShort: '简单来说',
     focus: '专注',

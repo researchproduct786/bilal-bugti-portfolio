@@ -36,7 +36,7 @@ export const fr: Dict = {
     home: 'Accueil',
     soundOn: 'Son activé',
     soundOff: 'Son coupé',
-    footerNote: 'Les six projets sont des travaux conceptuels personnels, avec des marques fictives et des données d’exemple. Aucun travail client n’est montré ni revendiqué.',
+    footerNote: 'Six projets du portfolio sont des démonstrations conceptuelles clairement identifiées. Le travail privé avec des clients est présenté uniquement par des visuels recréés et anonymisés.',
     rights: 'Tous droits réservés.',
     breadcrumb: 'Fil d’Ariane',
     primaryNav: 'Navigation principale',
@@ -123,7 +123,7 @@ export const fr: Dict = {
     aboutKicker: 'À propos',
     aboutTitle: 'La curiosité d’abord. Tout le reste suit.',
     aboutBody:
-      'Six ou sept ans d’apprentissage autonome en développement, design, marketing et sur le fonctionnement réel des entreprises en ligne. Aucun titre inventé, aucune histoire de client empruntée.',
+      'Trois ans d’apprentissage autonome en développement, design, marketing et sur le fonctionnement réel des entreprises en ligne. Aucun titre inventé, aucune histoire de client empruntée.',
     testimonialKicker: 'Témoignages',
     testimonialTitle: 'Rien d’inventé — cette section assume donc d’être vide.',
     testimonialBody: 'Les avis réels ne sont publiés qu’avec les mots du client, son autorisation et un lien vers la source. L’espace réservé est affiché plutôt qu’une invention.',
@@ -240,7 +240,7 @@ export const fr: Dict = {
   },
   about: {
     kicker: 'À propos',
-    title: 'Six ou sept ans de curiosité prise au sérieux.',
+    title: 'Trois ans de curiosité prise au sérieux.',
     lede: 'Pas un parcours professionnel — un parcours d’apprentissage. Voici ce que j’ai réellement fait, dit simplement.',
     inShort: 'En bref',
     focus: 'Priorités',

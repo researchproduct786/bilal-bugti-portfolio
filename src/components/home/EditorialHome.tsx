@@ -151,7 +151,7 @@ export function EditorialHome({ t, c, L }: Props) {
           </figure>
           <div className="ed-about-copy">
             <h2 id="ed-about-title">Curiosity first.<br /><em>Useful work always.</em></h2>
-            <p>I’m Bilal — a self-directed builder. For 6–7 years, I’ve explored how technology can simplify business, learning by making, testing and improving real products and workflows.</p>
+            <p>I’m Bilal — a self-directed builder. I bring 3 years of hands-on experience building digital products and business systems that make work simpler.</p>
             <p className="ed-about-small">I work across web, mobile, e-commerce and automation — choosing the simplest useful solution, not the biggest stack.</p>
             <div className="ed-about-actions">
               <Btn href={L('/contact')}>Let’s talk about your project</Btn>
