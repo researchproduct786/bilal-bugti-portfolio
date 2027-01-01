@@ -6,6 +6,7 @@ import { Btn } from '@/components/site/Btn';
 import { EditorialProcess } from './EditorialProcess';
 import { AgentStudio } from './AgentStudio';
 import { VoiceAgentDemo } from './VoiceAgentDemo';
+import { RobotGuide } from './RobotGuide';
 
 type Props = { t: Dict; c: SiteContent; L: (path: string) => string };
 
@@ -52,6 +53,7 @@ export function EditorialHome({ t, c, L }: Props) {
         </div>
       </section>
 
+      <RobotGuide />
       <section id="work" className="ed-private" aria-labelledby="ed-private-title">
         <div className="ed-wrap">
           <header className="ed-section-head ed-private-head">

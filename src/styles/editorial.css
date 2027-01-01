@@ -364,3 +364,20 @@
  .ed-voice-controls{grid-template-columns:1fr 1fr}.ed-voice-controls label:last-of-type{grid-column:1/-1}.ed-voice-main{padding:18px 13px 14px}.ed-voice-top{font-size:7px;padding:12px}.ed-voice-main h4{font-size:20px}.ed-voice-script p{font-size:11px}.ed-voice-play{font-size:11px}.wa-float{right:16px}
 }
 @media(prefers-reduced-motion:reduce){.ed-agent-card,.wa-float{transition:none}.ed-voice-orb span,.ed-voice-orb span:nth-child(2),.ed-voice-orb span:nth-child(3){animation:none}}
+
+/* Scroll companion, worldwide badge and gentle section reveals */
+.rg { position: fixed; left: 12px; bottom: 84px; z-index: 30; pointer-events: none; transition: transform .35s ease-out; }
+.rg svg { display: block; animation: rg-float 2.6s ease-in-out infinite; }
+.rg-eyes { transform-box: fill-box; transform-origin: center; animation: rg-blink 4s infinite; }
+.rg-say { position: absolute; top: -30px; left: 18px; font-size: 22px; animation: rg-pop .5s cubic-bezier(.2,1.7,.4,1); }
+.rg-world { text-align: center; padding: 14px 16px; font-weight: 600; letter-spacing: .02em; }
+@keyframes rg-float { 50% { transform: translateY(-9px); } }
+@keyframes rg-blink { 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes rg-pop { from { transform: scale(0); } }
+@supports (animation-timeline: view()) {
+  .ed-case, .ed-pillar, .ed-agent-card, .ed-demo {
+    animation: rg-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%;
+  }
+}
+@keyframes rg-rise { from { opacity: 0; translate: 0 56px; scale: .94; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@media (prefers-reduced-motion: reduce) { .rg *, .ed-case, .ed-pillar, .ed-agent-card, .ed-demo { animation: none !important; } }
