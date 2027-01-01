@@ -40,7 +40,7 @@ export const en = {
     home: 'Home',
     soundOn: 'Sound on',
     soundOff: 'Sound off',
-    footerNote: 'All six projects are self-initiated concept work with fictional brands and sample data. No client work is shown or claimed.',
+    footerNote: 'Six portfolio builds are clearly labelled concept demos. Selected private client work is anonymised and shown only as recreated visuals.',
     rights: 'All rights reserved.',
     breadcrumb: 'Breadcrumb',
     primaryNav: 'Primary',
@@ -127,7 +127,7 @@ export const en = {
     aboutKicker: 'About',
     aboutTitle: 'Curious first. Everything else follows.',
     aboutBody:
-      'Six or seven years of self-directed learning across development, design, marketing and how online businesses really operate. No invented job titles, no borrowed client stories.',
+      'Three years of self-directed learning across development, design, marketing and how online businesses really operate. No invented job titles, no borrowed client stories.',
     testimonialKicker: 'Testimonials',
     testimonialTitle: 'Nothing invented — so this section is honest about being empty.',
     testimonialBody: 'Real reviews are published only with the client’s own words, permission and a link to the source. Reserved space is shown instead of a fabrication.',
@@ -244,7 +244,7 @@ export const en = {
   },
   about: {
     kicker: 'About',
-    title: 'Six or seven years of curiosity, taken seriously.',
+    title: 'Three years of curiosity, taken seriously.',
     lede: 'Not a career history — a learning history. Here is what I have actually been doing, stated plainly.',
     inShort: 'In short',
     focus: 'Focus',
@@ -255,7 +255,7 @@ export const en = {
     lessons: 'What it taught',
     honest: 'Stated honestly',
     honestBody:
-      'I have not re-branded learning as employment. My experience is years of self-directed learning and building under real constraints — slow hardware, unreliable connectivity, minimal budget — and that shows up in how I work.',
+      'Three years of practical experience. I keep learning, test ideas in real projects and choose technology around the business problem — not the other way around.',
   },
   contact: {
     kicker: 'Contact',

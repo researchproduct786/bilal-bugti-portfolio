@@ -36,7 +36,7 @@ export const de: Dict = {
     home: 'Start',
     soundOn: 'Ton an',
     soundOff: 'Ton aus',
-    footerNote: 'Alle sechs Projekte sind eigenständige Konzeptarbeiten mit fiktiven Marken und Beispieldaten. Es wird keine Kundenarbeit gezeigt oder behauptet.',
+    footerNote: 'Sechs Portfolio-Projekte sind klar gekennzeichnete Konzept-Demos. Ausgewählte private Kundenarbeit wird nur anonymisiert und als nachgestellte Visualisierung gezeigt.',
     rights: 'Alle Rechte vorbehalten.',
     breadcrumb: 'Brotkrümelnavigation',
     primaryNav: 'Hauptnavigation',
@@ -123,7 +123,7 @@ export const de: Dict = {
     aboutKicker: 'Über mich',
     aboutTitle: 'Zuerst die Neugier. Alles andere folgt.',
     aboutBody:
-      'Sechs bis sieben Jahre selbstbestimmtes Lernen in Entwicklung, Design, Marketing und darin, wie Online-Geschäfte wirklich funktionieren. Keine erfundenen Titel, keine geliehenen Kundengeschichten.',
+      'Drei Jahre selbstbestimmtes Lernen in Entwicklung, Design, Marketing und darin, wie Online-Geschäfte wirklich funktionieren. Keine erfundenen Titel, keine geliehenen Kundengeschichten.',
     testimonialKicker: 'Referenzen',
     testimonialTitle: 'Nichts erfunden — deshalb sagt dieser Abschnitt offen, dass er leer ist.',
     testimonialBody: 'Echte Bewertungen erscheinen nur mit den Worten der Kundschaft, ihrer Erlaubnis und einem Link zur Quelle. Statt einer Erfindung wird reservierter Platz gezeigt.',
@@ -240,7 +240,7 @@ export const de: Dict = {
   },
   about: {
     kicker: 'Über mich',
-    title: 'Sechs bis sieben Jahre Neugier, ernst genommen.',
+    title: 'Drei Jahre Neugier, ernst genommen.',
     lede: 'Keine Berufsbiografie — eine Lerngeschichte. Hier steht klar, was ich tatsächlich getan habe.',
     inShort: 'Kurz gesagt',
     focus: 'Schwerpunkt',
