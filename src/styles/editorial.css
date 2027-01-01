@@ -381,3 +381,15 @@
 }
 @keyframes rg-rise { from { opacity: 0; translate: 0 56px; scale: .94; } to { opacity: 1; translate: 0 0; scale: 1; } }
 @media (prefers-reduced-motion: reduce) { .rg *, .ed-case, .ed-pillar, .ed-agent-card, .ed-demo { animation: none !important; } }
+
+/* Illustrative before/after stories */
+.st { padding: 80px 20px; max-width: 1180px; margin: 0 auto; }
+.st h2 { font-size: clamp(2rem, 6vw, 3.4rem); margin-bottom: 28px; }
+.st-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 1fr); gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
+.st-card { scroll-snap-align: start; border: 1px solid rgba(128,128,128,.35); border-radius: 22px; padding: 18px; }
+.st-card small { opacity: .7; }
+.st-card h3 { margin: 6px 0 12px; }
+.st-pic { aspect-ratio: 4 / 3; border-radius: 14px; background-size: cover; background-position: center; position: relative; margin-top: 12px; }
+.st-pic b { position: absolute; left: 10px; top: 10px; background: #101411; color: #fff; border-radius: 99px; padding: 3px 12px; font-size: 13px; }
+.st-pic b.ok { background: #5ef2c0; color: #101411; }
+.st-card p { margin-top: 8px; }
